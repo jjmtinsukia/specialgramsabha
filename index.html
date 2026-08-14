@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Gaon Sabha 2026 — PHED Tinsukia Deputation Roster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;900&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --saffron:#FF9933;
+    --saffron-deep:#E67E22;
+    --cream:#FBF8F1;
+    --white:#FFFFFF;
+    --green:#0F7A34;
+    --green-deep:#0A5C27;
+    --navy:#0B3D6E;
+    --charcoal:#1E1B16;
+    --gold:#B8892B;
+    --line: rgba(30,27,22,0.12);
+    --shadow: 0 10px 30px rgba(11,61,110,0.08);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--cream);
+    color:var(--charcoal);
+    font-family:'Source Sans 3', sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--saffron); color:#fff;}
+
+  /* ---------- Tricolor top rule ---------- */
+  .tricolor-bar{
+    height:6px;
+    width:100%;
+    background:linear-gradient(90deg, var(--saffron) 0 33.33%, var(--white) 33.33% 66.66%, var(--green) 66.66% 100%);
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    position:relative;
+    padding:64px 24px 48px;
+    text-align:center;
+    overflow:hidden;
+    background:
+      radial-gradient(ellipse at top, rgba(255,153,51,0.10), transparent 60%),
+      radial-gradient(ellipse at bottom, rgba(15,122,52,0.10), transparent 60%),
+      var(--cream);
+  }
+  .chakra{
+    position:absolute;
+    top:50%; left:50%;
+    width:640px; height:640px;
+    transform:translate(-50%,-50%);
+    opacity:0.05;
+    animation:spin 120s linear infinite;
+    z-index:0;
+  }
+  @keyframes spin{ to{ transform:translate(-50%,-50%) rotate(360deg);} }
+  @media (prefers-reduced-motion: reduce){ .chakra{animation:none;} }
+
+  .header-inner{position:relative; z-index:1; max-width:900px; margin:0 auto;}
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--navy);
+    background:rgba(11,61,110,0.06);
+    border:1px solid rgba(11,61,110,0.18);
+    padding:7px 16px;
+    border-radius:999px;
+    margin-bottom:26px;
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--green);}
+  h1{
+    font-family:'Playfair Display', serif;
+    font-weight:800;
+    font-size:clamp(34px, 5.4vw, 58px);
+    line-height:1.08;
+    margin:0 0 16px;
+    letter-spacing:-0.01em;
+  }
+  h1 em{
+    font-style:normal;
+    color:var(--saffron-deep);
+  }
+  .subtitle{
+    font-size:17px;
+    color:#5a5346;
+    max-width:560px;
+    margin:0 auto 30px;
+    line-height:1.6;
+  }
+  .date-chip{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13.5px;
+    color:var(--white);
+    background:linear-gradient(90deg, var(--saffron-deep), var(--gold), var(--green-deep));
+    padding:12px 24px;
+    border-radius:10px;
+    box-shadow:var(--shadow);
+  }
+  .date-chip b{font-weight:600; letter-spacing:0.03em;}
+  
+  .form-link-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13.5px;
+    letter-spacing:0.03em;
+    color:var(--white);
+    background:linear-gradient(90deg, var(--green-deep), var(--green));
+    padding:12px 24px;
+    border-radius:10px;
+    border:none;
+    box-shadow:var(--shadow);
+    cursor:pointer;
+    transition:all 0.2s ease;
+    text-decoration:none;
+    margin-top:16px;
+  }
+  .form-link-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 14px 35px rgba(15,122,52,0.2);
+  }
+
+  /* ---------- Stat strip ---------- */
+  .stats{
+    max-width:1080px;
+    margin:-30px auto 0;
+    padding:0 24px;
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:16px;
+  }
+  .stat-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:22px 20px;
+    box-shadow:var(--shadow);
+    border-top:3px solid var(--saffron);
+  }
+  .stat-card:nth-child(2){border-top-color:var(--navy);}
+  .stat-card:nth-child(3){border-top-color:var(--green);}
+  .stat-card:nth-child(4){border-top-color:var(--gold);}
+  .stat-num{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:36px;
+    line-height:1;
+    color:var(--charcoal);
+  }
+  .stat-label{
+    margin-top:8px;
+    font-size:12.5px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    color:#8a8071;
+    font-weight:600;
+  }
+
+  /* ---------- Coverage cards ---------- */
+  .coverage{
+    max-width:1080px;
+    margin:40px auto 0;
+    padding:0 24px;
+    position:relative;
+    z-index:2;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:16px;
+  }
+  .coverage-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:28px 24px;
+    box-shadow:var(--shadow);
+    text-align:center;
+  }
+  .coverage-card.allotted{border-left:4px solid var(--green);}
+  .coverage-card.pending{border-left:4px solid #e8a84c;}
+  .coverage-num{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:42px;
+    line-height:1;
+    margin-bottom:8px;
+  }
+  .coverage-card.allotted .coverage-num{color:var(--green-deep);}
+  .coverage-card.pending .coverage-num{color:#c9741f;}
+  .coverage-label{
+    font-size:13px;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    color:#8a8071;
+    font-weight:600;
+  }
+  .coverage-pct{
+    font-size:14px;
+    margin-top:10px;
+    color:#7a7261;
+    font-weight:500;
+  }
+
+  /* ---------- Section ---------- */
+  main{max-width:1080px; margin:0 auto; padding:64px 24px 40px;}
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:8px;
+  }
+  .section-title{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:28px;
+  }
+  .section-desc{
+    color:#7a7261;
+    font-size:15px;
+    max-width:520px;
+    margin:6px 0 32px;
+    line-height:1.55;
+  }
+
+  /* ---------- Status bar ---------- */
+  .status-bar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:14px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    color:#8a8071;
+    background:rgba(11,61,110,0.04);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:10px 16px;
+    margin-bottom:22px;
+    flex-wrap:wrap;
+  }
+  .status-bar.is-live #statusText{color:var(--green-deep);}
+  .status-bar.is-error #statusText{color:#b3401f;}
+  .status-dot{
+    display:inline-block;
+    width:7px; height:7px;
+    border-radius:50%;
+    background:#c9c1af;
+    margin-right:8px;
+  }
+  .status-bar.is-live .status-dot{background:var(--green); box-shadow:0 0 0 3px rgba(15,122,52,0.18);}
+  .status-bar.is-error .status-dot{background:#c0442a;}
+  .refresh-btn{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.03em;
+    background:var(--white);
+    border:1px solid var(--line);
+    color:var(--navy);
+    padding:6px 14px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:all .18s ease;
+  }
+  .refresh-btn:hover{border-color:var(--navy); background:rgba(11,61,110,0.06);}
+  .refresh-btn.spinning{animation:spin-icon 0.8s linear infinite;}
+  @keyframes spin-icon{ to{ transform:rotate(360deg);} }
+
+  .skeleton-msg, .empty-msg, .error-msg{
+    grid-column:1/-1;
+    text-align:center;
+    padding:48px 20px;
+    color:#a89f8e;
+    font-size:14.5px;
+    background:var(--white);
+    border:1px dashed var(--line);
+    border-radius:16px;
+  }
+  .error-msg{color:#b3401f; border-color:rgba(179,64,31,0.3); background:rgba(179,64,31,0.04);}
+
+  /* ---------- Filters ---------- */
+  .filters{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:30px;
+  }
+  .filter-btn{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:0.03em;
+    padding:9px 16px;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:var(--white);
+    color:var(--charcoal);
+    cursor:pointer;
+    transition:all .18s ease;
+  }
+  .filter-btn:hover{border-color:var(--saffron-deep); color:var(--saffron-deep);}
+  .filter-btn.active{
+    background:var(--navy);
+    border-color:var(--navy);
+    color:#fff;
+  }
+
+  /* ---------- Roster grid ---------- */
+  .roster{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(260px, 1fr));
+    gap:20px;
+  }
+  .card{
+    position:relative;
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:26px 22px 22px;
+    box-shadow:var(--shadow);
+    transition:transform .2s ease, box-shadow .2s ease;
+    overflow:hidden;
+  }
+  .card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 18px 40px rgba(11,61,110,0.14);
+  }
+  .card::before{
+    content:"";
+    position:absolute;
+    top:0; left:0; right:0;
+    height:4px;
+    background:linear-gradient(90deg, var(--saffron) 0 33.33%, #e8e2d2 33.33% 66.66%, var(--green) 66.66% 100%);
+  }
+  .card-gp-label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.1em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:6px;
+  }
+  .card-gp{
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:22px;
+    margin-bottom:18px;
+    color:var(--navy);
+  }
+  .rep-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:14px;
+  }
+  .avatar{
+    width:42px; height:42px;
+    border-radius:50%;
+    background:linear-gradient(135deg, var(--saffron), var(--gold));
+    display:flex; align-items:center; justify-content:center;
+    color:#fff;
+    font-family:'Playfair Display', serif;
+    font-weight:700;
+    font-size:16px;
+    flex-shrink:0;
+  }
+  .rep-name{font-weight:600; font-size:15.5px; line-height:1.25;}
+  .badge{
+    display:inline-block;
+    margin-top:3px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.04em;
+    color:var(--green-deep);
+    background:rgba(15,122,52,0.09);
+    border:1px solid rgba(15,122,52,0.2);
+    padding:2px 9px;
+    border-radius:999px;
+  }
+  .contact-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-top:1px dashed var(--line);
+    padding-top:14px;
+    margin-top:4px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:#5a5346;
+  }
+  .contact-row a{color:var(--navy); text-decoration:none;}
+  .contact-row a:hover{text-decoration:underline;}
+  .timestamp{
+    font-size:10.5px;
+    color:#a89f8e;
+    margin-top:10px;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    max-width:1080px;
+    margin:40px auto 0;
+    padding:28px 24px 48px;
+    border-top:1px solid var(--line);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:14px;
+    font-size:13px;
+    color:#8a8071;
+  }
+  .flag-mini{display:flex; gap:4px;}
+  .flag-mini span{width:14px; height:14px; border-radius:3px;}
+  .flag-mini span:nth-child(1){background:var(--saffron);}
+  .flag-mini span:nth-child(2){background:var(--white); border:1px solid var(--line);}
+  .flag-mini span:nth-child(3){background:var(--green);}
+
+  @media (max-width:720px){
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .coverage{grid-template-columns:1fr;}
+  }
+  @media (max-width:480px){
+    .stats{grid-template-columns:1fr 1fr;}
+    header{padding:48px 18px 40px;}
+  }
+
+  a:focus-visible, button:focus-visible{
+    outline:2px solid var(--navy);
+    outline-offset:2px;
+  }
+</style>
+</head>
+<body>
+
+<div class="tricolor-bar"></div>
+
+<header>
+  <svg class="chakra" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="none" stroke="#0B3D6E" stroke-width="2"/>
+    <circle cx="50" cy="50" r="4" fill="#0B3D6E"/>
+    <g stroke="#0B3D6E" stroke-width="1.4">
+      <!-- 24 spokes -->
+      <script>/* spokes generated below via inline markup */</script>
+    </g>
+    <g id="spokes"></g>
+  </svg>
+  <div class="header-inner">
+    <div class="eyebrow"><span class="dot"></span> PHED · TINSUKIA DIVISION</div>
+    <h1>Special Gaon Sabha, <em>Independence Day</em> 2026</h1>
+    <p class="subtitle">Departmental deputation roster — one PHED representative assigned to each Gram Panchayat for the special Gaon Sabha convened on the occasion of the 80th Independence Day.</p>
+    <div style="margin-bottom:12px;">
+      <div class="date-chip">
+        <span>🇮🇳</span>
+        <b>15 AUGUST 2026</b>
+        <span style="opacity:.6">|</span>
+        <span>GRAM PANCHAYAT LEVEL</span>
+      </div>
+    </div>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdIP5hyWjWMnNWG-4u_BxV25q86BD3A2xBjNI5VY-BCjyGiWw/viewform?usp=sharing&ouid=106062066494073054368" target="_blank" class="form-link-btn">
+      📝 Submit Deputation Details
+    </a>
+  </div>
+</header>
+
+<section class="stats">
+  <div class="stat-card">
+    <div class="stat-num" id="stat-gp">–</div>
+    <div class="stat-label">Gram Panchayats Covered</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num" id="stat-reps">–</div>
+    <div class="stat-label">Representatives Deputed</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num" id="stat-bwc">–</div>
+    <div class="stat-label">BWCs on Duty</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num" id="stat-desig">–</div>
+    <div class="stat-label">Designations Represented</div>
+  </div>
+</section>
+
+<section class="coverage">
+  <div class="coverage-card allotted">
+    <div class="coverage-num" id="allotted-num">–</div>
+    <div class="coverage-label">Allotted Gram Panchayats</div>
+    <div class="coverage-pct" id="allotted-pct"></div>
+  </div>
+  <div class="coverage-card pending">
+    <div class="coverage-num" id="pending-num">–</div>
+    <div class="coverage-label">Pending Gram Panchayats</div>
+    <div class="coverage-pct" id="pending-pct"></div>
+  </div>
+</section>
+
+<main>
+  <div class="section-head">
+    <div>
+      <div class="section-title">Deputation Roster</div>
+      <p class="section-desc">Each card records who from PHED will attend on behalf of the department, their designation, and a direct contact number for coordination on the day.</p>
+    </div>
+  </div>
+
+  <div class="status-bar" id="statusBar">
+    <span id="statusText">Connecting to live sheet…</span>
+    <button class="refresh-btn" id="refreshBtn" title="Refresh now">⟳ Refresh</button>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="roster" id="roster">
+    <div class="skeleton-msg" id="skeletonMsg">Loading roster from the published sheet…</div>
+  </div>
+</main>
+
+<footer>
+  <div>Public Health Engineering Department, Tinsukia · Roster compiled from Gram Panchayat submissions</div>
+  <div class="flag-mini"><span></span><span></span><span></span></div>
+</footer>
+
+<script>
+const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSc3J_tGKB3wcVOe1pCqLYEcQzCQL8yXDDl7xDD6-YB05M0uVMF9iX4YE3Y2CM4FBEMPqDB2HJ7QZmU/pub?gid=899719743&single=true&output=csv";
+const TOTAL_GRAM_PANCHAYATS = 86;
+
+let allData = [];
+let activeFilter = "ALL";
+
+function initials(name){
+  return (name||"").split(" ").filter(Boolean).map(w=>w[0]).join("").slice(0,2).toUpperCase() || "?";
+}
+
+function parseCSV(text){
+  const rows = [];
+  let row = [], field = "", inQuotes = false;
+  for(let i=0;i<text.length;i++){
+    const c = text[i], next = text[i+1];
+    if(inQuotes){
+      if(c === '"' && next === '"'){ field += '"'; i++; }
+      else if(c === '"'){ inQuotes = false; }
+      else { field += c; }
+    } else {
+      if(c === '"'){ inQuotes = true; }
+      else if(c === ','){ row.push(field); field = ""; }
+      else if(c === '\r'){ /* skip */ }
+      else if(c === '\n'){ row.push(field); rows.push(row); row = []; field = ""; }
+      else { field += c; }
+    }
+  }
+  if(field.length || row.length){ row.push(field); rows.push(row); }
+  return rows.filter(r => r.some(cell => cell.trim() !== ""));
+}
+
+function normalizeRows(rows){
+  if(!rows.length) return [];
+  const header = rows[0].map(h => h.trim().toUpperCase());
+  const idx = {
+    ts: header.findIndex(h => h.includes("TIMESTAMP")),
+    gp: header.findIndex(h => h.includes("GRAM PANCHAYAT")),
+    name: header.findIndex(h => h.includes("REPRESENTATIVE") && !h.includes("DESIGNATION") && !h.includes("CONTACT")),
+    desig: header.findIndex(h => h.includes("DESIGNATION")),
+    contact: header.findIndex(h => h.includes("CONTACT")),
+  };
+  return rows.slice(1).map(r => ({
+    ts: idx.ts > -1 ? (r[idx.ts]||"").trim() : "",
+    gp: idx.gp > -1 ? titleCase((r[idx.gp]||"").trim()) : "",
+    name: idx.name > -1 ? titleCase((r[idx.name]||"").trim()) : "",
+    desig: idx.desig > -1 ? (r[idx.desig]||"").trim().toUpperCase() : "",
+    contact: idx.contact > -1 ? (r[idx.contact]||"").trim() : "",
+  })).filter(d => d.gp || d.name);
+}
+
+function titleCase(str){
+  return str.replace(/\w\S*/g, w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase());
+}
+
+function renderFilters(list){
+  const desigs = [...new Set(list.map(d => d.desig).filter(Boolean))].sort();
+  const container = document.getElementById('filters');
+  const btns = [`<button class="filter-btn${activeFilter==='ALL'?' active':''}" data-filter="ALL">All Panchayats</button>`]
+    .concat(desigs.map(d => `<button class="filter-btn${activeFilter===d?' active':''}" data-filter="${d}">${titleCase(d)}</button>`));
+  container.innerHTML = btns.join('');
+}
+
+function renderStats(list){
+  const allottedGPs = new Set(list.map(d => d.gp)).size;
+  const pendingGPs = TOTAL_GRAM_PANCHAYATS - allottedGPs;
+  
+  document.getElementById('stat-gp').textContent = allottedGPs;
+  document.getElementById('stat-reps').textContent = list.length;
+  document.getElementById('stat-bwc').textContent = list.filter(d => d.desig === 'BWC').length;
+  document.getElementById('stat-desig').textContent = new Set(list.map(d=>d.desig)).size;
+  
+  document.getElementById('allotted-num').textContent = allottedGPs;
+  document.getElementById('pending-num').textContent = pendingGPs;
+  
+  const allottedPct = ((allottedGPs / TOTAL_GRAM_PANCHAYATS) * 100).toFixed(1);
+  const pendingPct = ((pendingGPs / TOTAL_GRAM_PANCHAYATS) * 100).toFixed(1);
+  
+  document.getElementById('allotted-pct').textContent = `${allottedPct}% of ${TOTAL_GRAM_PANCHAYATS} total`;
+  document.getElementById('pending-pct').textContent = `${pendingPct}% of ${TOTAL_GRAM_PANCHAYATS} total`;
+}
+
+function renderRoster(){
+  const roster = document.getElementById('roster');
+  const list = activeFilter === 'ALL' ? allData : allData.filter(d => d.desig === activeFilter);
+
+  if(!list.length){
+    roster.innerHTML = `<div class="empty-msg">No entries yet for this filter. New submissions will appear here as soon as they come in.</div>`;
+    return;
+  }
+
+  roster.innerHTML = list.map(item => `
+    <div class="card">
+      <div class="card-gp-label">Gram Panchayat</div>
+      <div class="card-gp">${item.gp || "—"}</div>
+      <div class="rep-row">
+        <div class="avatar">${initials(item.name)}</div>
+        <div>
+          <div class="rep-name">${item.name || "—"}</div>
+          <div class="badge">${item.desig || "—"}</div>
+        </div>
+      </div>
+      <div class="contact-row">
+        <span>Contact</span>
+        ${item.contact ? `<a href="tel:+91${item.contact}">${item.contact}</a>` : '<span>—</span>'}
+      </div>
+      <div class="timestamp">${item.ts ? `Deputation confirmed ${item.ts}` : ''}</div>
+    </div>
+  `).join('');
+}
+
+function setStatus(state, text){
+  const bar = document.getElementById('statusBar');
+  bar.classList.remove('is-live','is-error');
+  if(state) bar.classList.add(state);
+  document.getElementById('statusText').innerHTML = `<span class="status-dot"></span>${text}`;
+}
+
+async function loadData(isManualRefresh){
+  const refreshBtn = document.getElementById('refreshBtn');
+  refreshBtn.classList.add('spinning');
+  setStatus(null, isManualRefresh ? 'Refreshing from the live sheet…' : 'Connecting to live sheet…');
+
+  try{
+    const bust = Date.now();
+    const res = await fetch(`${CSV_URL}&t=${bust}`, { cache: 'no-store' });
+    if(!res.ok) throw new Error(`Sheet responded with ${res.status}`);
+    const text = await res.text();
+    const rows = parseCSV(text);
+    const parsed = normalizeRows(rows);
+
+    if(!parsed.length) throw new Error('No rows found in sheet');
+
+    allData = parsed;
+    renderFilters(allData);
+    renderStats(allData);
+    renderRoster();
+
+    const now = new Date();
+    setStatus('is-live', `Live — synced ${now.toLocaleTimeString()} · ${allData.length} entries from the published sheet`);
+  } catch(err){
+    console.error(err);
+    if(allData.length){
+      setStatus('is-error', `Couldn't refresh (${err.message}) — showing last synced data`);
+    } else {
+      setStatus('is-error', `Couldn't load the live sheet (${err.message})`);
+      document.getElementById('roster').innerHTML = `<div class="error-msg">Unable to reach the published sheet from this browser.<br>Check that the sheet is still published to the web (File → Share → Publish to web), then hit Refresh.</div>`;
+    }
+  } finally {
+    refreshBtn.classList.remove('spinning');
+  }
+}
+
+document.getElementById('filters').addEventListener('click', (e)=>{
+  const btn = e.target.closest('.filter-btn');
+  if(!btn) return;
+  activeFilter = btn.dataset.filter;
+  renderFilters(allData);
+  renderRoster();
+});
+
+document.getElementById('refreshBtn').addEventListener('click', () => loadData(true));
+
+loadData(false);
+setInterval(() => loadData(false), 60000);
+
+const spokesGroup = document.getElementById('spokes');
+const cx=50, cy=50, rInner=6, rOuter=44;
+let spokesSVG = '';
+for(let i=0;i<24;i++){
+  const angle = (i * 15) * Math.PI/180;
+  const x1 = cx + rInner*Math.cos(angle);
+  const y1 = cy + rInner*Math.sin(angle);
+  const x2 = cx + rOuter*Math.cos(angle);
+  const y2 = cy + rOuter*Math.sin(angle);
+  spokesSVG += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#0B3D6E" stroke-width="1.2"/>`;
+}
+spokesGroup.innerHTML = spokesSVG;
+</script>
+
+</body>
+</html>
